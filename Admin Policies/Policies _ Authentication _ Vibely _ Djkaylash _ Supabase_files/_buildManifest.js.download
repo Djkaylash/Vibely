@@ -1,0 +1,815 @@
+self.__BUILD_MANIFEST = {
+  "/404": [
+    "static/chunks/0j.9uo9z8pzis.js"
+  ],
+  "/500": [
+    "static/chunks/04nzmn6546c1-.js"
+  ],
+  "/_error": [
+    "static/chunks/019ig77cv063e.js"
+  ],
+  "/account/audit": [
+    "static/chunks/059-iw~ibfd1..js"
+  ],
+  "/account/me": [
+    "static/chunks/0524u39xhmxry.js"
+  ],
+  "/account/security": [
+    "static/chunks/0rlvltircvv_h.js"
+  ],
+  "/account/tokens": [
+    "static/chunks/0rnfkxbc5m.az.js"
+  ],
+  "/account/tokens/scoped": [
+    "static/chunks/09r_0frf6~5bl.js"
+  ],
+  "/authorize": [
+    "static/chunks/08~e87o6tnkts.js"
+  ],
+  "/aws-marketplace-onboarding": [
+    "static/chunks/0-ykg~z6vf~rm.js"
+  ],
+  "/claim-project": [
+    "static/chunks/0g-s4vle3g~6k.js"
+  ],
+  "/cli/login": [
+    "static/chunks/13wo.5ekafps2.js"
+  ],
+  "/forgot-password": [
+    "static/chunks/11wxcniq2m7lh.js"
+  ],
+  "/forgot-password-mfa": [
+    "static/chunks/0jzn28or6cmmo.js"
+  ],
+  "/integrations/github/authorize": [
+    "static/chunks/0-ykpqq.mdq3f.js"
+  ],
+  "/integrations/vercel/[slug]/deploy-button/new-project": [
+    "static/chunks/0ykdy_sn.ffcz.js"
+  ],
+  "/integrations/vercel/[slug]/marketplace/choose-project": [
+    "static/chunks/0_sldpudef4.u.js"
+  ],
+  "/integrations/vercel/install": [
+    "static/chunks/0wi8a~d3f2o3b.js"
+  ],
+  "/join": [
+    "static/chunks/0vn.74ditn3ic.js"
+  ],
+  "/logout": [
+    "static/chunks/0oeh~k008ef8j.js"
+  ],
+  "/maintenance": [
+    "static/chunks/0t2jvzp3-4xd6.js"
+  ],
+  "/new": [
+    "static/chunks/0dc8v5z08phg2.js"
+  ],
+  "/new/[slug]": [
+    "static/chunks/0tzg3wha023m2.js"
+  ],
+  "/org": [
+    "static/chunks/0wrpj.2145zsz.js"
+  ],
+  "/org/[slug]": [
+    "static/chunks/0jsnns26_e6ku.js"
+  ],
+  "/org/[slug]/apps": [
+    "static/chunks/06nz.x80jb71~.js"
+  ],
+  "/org/[slug]/audit": [
+    "static/chunks/0ogccm~6y6psi.js"
+  ],
+  "/org/[slug]/billing": [
+    "static/chunks/0z.~mtfdic0rn.js"
+  ],
+  "/org/[slug]/documents": [
+    "static/chunks/0~0e.qdkz.paz.js"
+  ],
+  "/org/[slug]/general": [
+    "static/chunks/0ba6x3nlcq2pz.js"
+  ],
+  "/org/[slug]/integrations": [
+    "static/chunks/15d4rh9ov-r-l.js"
+  ],
+  "/org/[slug]/private-apps": [
+    "static/chunks/18dv_khan2ga0.js"
+  ],
+  "/org/[slug]/security": [
+    "static/chunks/0zd9xz5j31zwc.js"
+  ],
+  "/org/[slug]/sso": [
+    "static/chunks/0qgml9b5998j5.js"
+  ],
+  "/org/[slug]/team": [
+    "static/chunks/03~um35rmenmm.js"
+  ],
+  "/org/[slug]/usage": [
+    "static/chunks/0~x5x-cljep5j.js"
+  ],
+  "/org/[slug]/webhooks": [
+    "static/chunks/182ik1-h1p1ib.js"
+  ],
+  "/org/[slug]/webhooks/[endpointId]": [
+    "static/chunks/05kpxqzh-hp-w.js"
+  ],
+  "/org/_/[[...routeSlug]]": [
+    "static/chunks/0j8_hdijhyrrl.js"
+  ],
+  "/organizations": [
+    "static/chunks/0im18eqrn2_nt.js"
+  ],
+  "/partners/stripe/projects/login": [
+    "static/chunks/0w338dquzzjr..js"
+  ],
+  "/project/[ref]": [
+    "static/chunks/12y3ib7gy02ar.js"
+  ],
+  "/project/[ref]/advisors/performance": [
+    "static/chunks/17ije3x~rde6a.js"
+  ],
+  "/project/[ref]/advisors/rules/performance": [
+    "static/chunks/0yavc1tb._o_7.js"
+  ],
+  "/project/[ref]/advisors/rules/security": [
+    "static/chunks/0h_~w8m9rjapk.js"
+  ],
+  "/project/[ref]/advisors/security": [
+    "static/chunks/0xu.w~huepr_p.js"
+  ],
+  "/project/[ref]/api": [
+    "static/chunks/0ru464_c7ej9g.js"
+  ],
+  "/project/[ref]/auth/audit-logs": [
+    "static/chunks/0vn-cz8qjbe9t.js"
+  ],
+  "/project/[ref]/auth/hooks": [
+    "static/chunks/0~yei4uk6a-bb.js"
+  ],
+  "/project/[ref]/auth/mfa": [
+    "static/chunks/0ondxv-.y9khh.js"
+  ],
+  "/project/[ref]/auth/oauth-apps": [
+    "static/chunks/0cbpvet3_57ba.js"
+  ],
+  "/project/[ref]/auth/oauth-server": [
+    "static/chunks/027ivgrkyzahb.js"
+  ],
+  "/project/[ref]/auth/overview": [
+    "static/chunks/02zmi3rsf7n7p.js"
+  ],
+  "/project/[ref]/auth/passkeys": [
+    "static/chunks/0_-4y1zpfy3u8.js"
+  ],
+  "/project/[ref]/auth/performance": [
+    "static/chunks/17zdvf7oah_cd.js"
+  ],
+  "/project/[ref]/auth/policies": [
+    "static/chunks/0zd8gd1r7o94..js"
+  ],
+  "/project/[ref]/auth/protection": [
+    "static/chunks/180nc12zhmi2i.js"
+  ],
+  "/project/[ref]/auth/providers": [
+    "static/chunks/0v6d0k2vgjo8q.js"
+  ],
+  "/project/[ref]/auth/rate-limits": [
+    "static/chunks/0thslncbcmn-z.js"
+  ],
+  "/project/[ref]/auth/sessions": [
+    "static/chunks/0dzq4_oo4yf0m.js"
+  ],
+  "/project/[ref]/auth/smtp": [
+    "static/chunks/0ln0oq145-ts4.js"
+  ],
+  "/project/[ref]/auth/templates": [
+    "static/chunks/0hyjd97mng7n7.js"
+  ],
+  "/project/[ref]/auth/templates/[templateId]": [
+    "static/chunks/0plwdiku.i272.js"
+  ],
+  "/project/[ref]/auth/third-party": [
+    "static/chunks/0d-6eb.-u673p.js"
+  ],
+  "/project/[ref]/auth/url-configuration": [
+    "static/chunks/15_2eux.40h-~.js"
+  ],
+  "/project/[ref]/auth/users": [
+    "static/chunks/0yjl6ii4z9~3l.js"
+  ],
+  "/project/[ref]/branches": [
+    "static/chunks/0fr6r8n~la7to.js"
+  ],
+  "/project/[ref]/branches/merge-requests": [
+    "static/chunks/13tyii37cfj60.js"
+  ],
+  "/project/[ref]/database/backups/pitr": [
+    "static/chunks/0zh3qdxe63z3~.js"
+  ],
+  "/project/[ref]/database/backups/restore-to-new-project": [
+    "static/chunks/139v8a7tg~qxh.js"
+  ],
+  "/project/[ref]/database/backups/scheduled": [
+    "static/chunks/0wnqptsj~ey1a.js"
+  ],
+  "/project/[ref]/database/column-privileges": [
+    "static/chunks/0miqpx7gp1x~e.js"
+  ],
+  "/project/[ref]/database/extensions": [
+    "static/chunks/00__197f6a0q1.js"
+  ],
+  "/project/[ref]/database/functions": [
+    "static/chunks/06vn5aoy_jyin.js"
+  ],
+  "/project/[ref]/database/indexes": [
+    "static/chunks/0zzdyy.qgkg4n.js"
+  ],
+  "/project/[ref]/database/migrations": [
+    "static/chunks/0-x~ol.nu~smo.js"
+  ],
+  "/project/[ref]/database/publications": [
+    "static/chunks/15swt2k0xok5h.js"
+  ],
+  "/project/[ref]/database/publications/[id]": [
+    "static/chunks/16_946to0uyiu.js"
+  ],
+  "/project/[ref]/database/replication": [
+    "static/chunks/0~833s8-e-f4~.js"
+  ],
+  "/project/[ref]/database/replication/[pipelineId]": [
+    "static/chunks/0kt0s14g-c7k5.js"
+  ],
+  "/project/[ref]/database/replication/replica/[replicaId]": [
+    "static/chunks/0mfpdv.qurj2f.js"
+  ],
+  "/project/[ref]/database/roles": [
+    "static/chunks/0h1vvmdwkvf4u.js"
+  ],
+  "/project/[ref]/database/schemas": [
+    "static/chunks/04m_dboc73pae.js"
+  ],
+  "/project/[ref]/database/settings": [
+    "static/chunks/0sdnt9lg.9cfq.js"
+  ],
+  "/project/[ref]/database/tables": [
+    "static/chunks/01cn9fle45t1c.js"
+  ],
+  "/project/[ref]/database/tables/[id]": [
+    "static/chunks/0xoy-l1gsn_qm.js"
+  ],
+  "/project/[ref]/database/triggers": [
+    "static/chunks/090b4bcghg_pn.js"
+  ],
+  "/project/[ref]/database/triggers/data": [
+    "static/chunks/0pq--elmso6ty.js"
+  ],
+  "/project/[ref]/database/triggers/event": [
+    "static/chunks/0284lmzrg4j8d.js"
+  ],
+  "/project/[ref]/database/types": [
+    "static/chunks/16~2tovcjk0x6.js"
+  ],
+  "/project/[ref]/editor": [
+    "static/chunks/0q36bo.w~noxa.js"
+  ],
+  "/project/[ref]/editor/[id]": [
+    "static/chunks/118-pty1llfzd.js"
+  ],
+  "/project/[ref]/editor/new": [
+    "static/chunks/0kjkn_-5mqd90.js"
+  ],
+  "/project/[ref]/functions": [
+    "static/chunks/12kybu9fh0tf1.js"
+  ],
+  "/project/[ref]/functions/[functionSlug]": [
+    "static/chunks/10vqe5ffo0bit.js"
+  ],
+  "/project/[ref]/functions/[functionSlug]/code": [
+    "static/chunks/053ggjjb-_n0g.js"
+  ],
+  "/project/[ref]/functions/[functionSlug]/details": [
+    "static/chunks/049lw8wnj07it.js"
+  ],
+  "/project/[ref]/functions/[functionSlug]/invocations": [
+    "static/chunks/007om2pwobj0t.js"
+  ],
+  "/project/[ref]/functions/[functionSlug]/logs": [
+    "static/chunks/0zbizfrbs96.q.js"
+  ],
+  "/project/[ref]/functions/new": [
+    "static/chunks/07u-x94.5f0fk.js"
+  ],
+  "/project/[ref]/functions/secrets": [
+    "static/chunks/0r715~.khg2pc.js"
+  ],
+  "/project/[ref]/integrations": [
+    "static/chunks/01pl.m9ch~5wp.js"
+  ],
+  "/project/[ref]/integrations/[id]": [
+    "static/chunks/06yzbwson06c1.js"
+  ],
+  "/project/[ref]/integrations/[id]/[pageId]": [
+    "static/chunks/0vq~rfzqlasw1.js"
+  ],
+  "/project/[ref]/integrations/[id]/[pageId]/[childId]": [
+    "static/chunks/163xbqm~6-38_.js"
+  ],
+  "/project/[ref]/logs": [
+    "static/chunks/0feg7ywh597kf.js"
+  ],
+  "/project/[ref]/logs/auth-logs": [
+    "static/chunks/17kvbf4ynee88.js"
+  ],
+  "/project/[ref]/logs/cron-logs": [
+    "static/chunks/0yof727ud6tjz.js"
+  ],
+  "/project/[ref]/logs/dedicated-pooler-logs": [
+    "static/chunks/0w9v-9g30uon3.js"
+  ],
+  "/project/[ref]/logs/edge-functions-logs": [
+    "static/chunks/0o83kyuztcuq1.js"
+  ],
+  "/project/[ref]/logs/edge-logs": [
+    "static/chunks/029zzmwu_hlde.js"
+  ],
+  "/project/[ref]/logs/explorer": [
+    "static/chunks/026b_apr2uph3.js"
+  ],
+  "/project/[ref]/logs/explorer/recent": [
+    "static/chunks/04405d-yvkbc_.js"
+  ],
+  "/project/[ref]/logs/explorer/saved": [
+    "static/chunks/0hea2.~bvuhj-.js"
+  ],
+  "/project/[ref]/logs/explorer/templates": [
+    "static/chunks/0k9b5u9-0l_gs.js"
+  ],
+  "/project/[ref]/logs/pg-upgrade-logs": [
+    "static/chunks/14bphnowl8350.js"
+  ],
+  "/project/[ref]/logs/pgcron-logs": [
+    "static/chunks/0s2qjllobvn9s.js"
+  ],
+  "/project/[ref]/logs/pooler-logs": [
+    "static/chunks/0j2ab4whaa2-w.js"
+  ],
+  "/project/[ref]/logs/postgres-logs": [
+    "static/chunks/12ax6q06b0nun.js"
+  ],
+  "/project/[ref]/logs/postgrest-logs": [
+    "static/chunks/0fijnqzbxl~ak.js"
+  ],
+  "/project/[ref]/logs/realtime-logs": [
+    "static/chunks/0em0oqyx.y9~8.js"
+  ],
+  "/project/[ref]/logs/replication-logs": [
+    "static/chunks/0wqjb81a664cf.js"
+  ],
+  "/project/[ref]/logs/storage-logs": [
+    "static/chunks/0_q30q._fl84o.js"
+  ],
+  "/project/[ref]/merge": [
+    "static/chunks/0.-xk3nr.y0.8.js"
+  ],
+  "/project/[ref]/observability": [
+    "static/chunks/0_fwgvv2~bxse.js"
+  ],
+  "/project/[ref]/observability/[id]": [
+    "static/chunks/0rr6_3t4hdl-7.js"
+  ],
+  "/project/[ref]/observability/api-overview": [
+    "static/chunks/0o0b-9zxon52r.js"
+  ],
+  "/project/[ref]/observability/auth": [
+    "static/chunks/0x~xf9aejz43r.js"
+  ],
+  "/project/[ref]/observability/database": [
+    "static/chunks/0f4dcm97ya6nr.js"
+  ],
+  "/project/[ref]/observability/edge-functions": [
+    "static/chunks/0f3.yso0jvm13.js"
+  ],
+  "/project/[ref]/observability/postgrest": [
+    "static/chunks/0vu4fn3ko.4kl.js"
+  ],
+  "/project/[ref]/observability/query-insights": [
+    "static/chunks/0kqb6.77bh2kl.js"
+  ],
+  "/project/[ref]/observability/query-performance": [
+    "static/chunks/182w2gis3av.~.js"
+  ],
+  "/project/[ref]/observability/realtime": [
+    "static/chunks/05t_zcdz1saed.js"
+  ],
+  "/project/[ref]/observability/storage": [
+    "static/chunks/12je.kgh9ud_d.js"
+  ],
+  "/project/[ref]/realtime/inspector": [
+    "static/chunks/14ura8ijk0p88.js"
+  ],
+  "/project/[ref]/realtime/policies": [
+    "static/chunks/0b2-x9vims4zg.js"
+  ],
+  "/project/[ref]/realtime/settings": [
+    "static/chunks/168qnwle30di-.js"
+  ],
+  "/project/[ref]/settings/addons": [
+    "static/chunks/0c6a0p8kaudw_.js"
+  ],
+  "/project/[ref]/settings/api": [
+    "static/chunks/12f08-62jney1.js"
+  ],
+  "/project/[ref]/settings/api-keys": [
+    "static/chunks/0e8dwo2pztvgv.js"
+  ],
+  "/project/[ref]/settings/api-keys/legacy": [
+    "static/chunks/0rg9~yq5lraow.js"
+  ],
+  "/project/[ref]/settings/billing/usage": [
+    "static/chunks/16~lviyuxy640.js"
+  ],
+  "/project/[ref]/settings/compute-and-disk": [
+    "static/chunks/0vxykyv.-8737.js"
+  ],
+  "/project/[ref]/settings/dashboard": [
+    "static/chunks/0ccq.btla6ku..js"
+  ],
+  "/project/[ref]/settings/general": [
+    "static/chunks/0d6rpqpz5_83f.js"
+  ],
+  "/project/[ref]/settings/infrastructure": [
+    "static/chunks/0hfky8rzb-r-s.js"
+  ],
+  "/project/[ref]/settings/integrations": [
+    "static/chunks/0bsktv5qlzz.w.js"
+  ],
+  "/project/[ref]/settings/jwt": [
+    "static/chunks/0nqv0erbxsmpg.js"
+  ],
+  "/project/[ref]/settings/jwt/legacy": [
+    "static/chunks/05znb-~u-4bc~.js"
+  ],
+  "/project/[ref]/settings/log-drains": [
+    "static/chunks/0w27nfrtp04-r.js"
+  ],
+  "/project/[ref]/settings/webhooks": [
+    "static/chunks/0nef8i5oe1d6v.js"
+  ],
+  "/project/[ref]/settings/webhooks/[endpointId]": [
+    "static/chunks/0ovrvsk5b-tk~.js"
+  ],
+  "/project/[ref]/sql": [
+    "static/chunks/01lj-09ob3~b4.js"
+  ],
+  "/project/[ref]/sql/[id]": [
+    "static/chunks/0w~lbj2b8-glm.js"
+  ],
+  "/project/[ref]/sql/quickstarts": [
+    "static/chunks/0en6vyhfffi74.js"
+  ],
+  "/project/[ref]/sql/templates": [
+    "static/chunks/0sr~2nljlyyh3.js"
+  ],
+  "/project/[ref]/storage/analytics": [
+    "static/chunks/0i.co50fx6nhf.js"
+  ],
+  "/project/[ref]/storage/analytics/buckets/[bucketId]": [
+    "static/chunks/09u9_c-rul8sa.js"
+  ],
+  "/project/[ref]/storage/files": [
+    "static/chunks/0nm340nztnqbk.js"
+  ],
+  "/project/[ref]/storage/files/buckets/[bucketId]": [
+    "static/chunks/0r8ojg.osc5zo.js"
+  ],
+  "/project/[ref]/storage/files/policies": [
+    "static/chunks/1115qoucn03iw.js"
+  ],
+  "/project/[ref]/storage/files/settings": [
+    "static/chunks/0z4da97ml_4j8.js"
+  ],
+  "/project/[ref]/storage/s3": [
+    "static/chunks/04v63na0m1o7b.js"
+  ],
+  "/project/[ref]/storage/vectors": [
+    "static/chunks/10v.iwu0ph~fe.js"
+  ],
+  "/project/[ref]/storage/vectors/buckets/[bucketId]": [
+    "static/chunks/13alo07_jlnlg.js"
+  ],
+  "/project/_/[[...routeSlug]]": [
+    "static/chunks/0vkrw.5~r9cbx.js"
+  ],
+  "/redeem": [
+    "static/chunks/0xxq2hbiyh~-_.js"
+  ],
+  "/reset-password": [
+    "static/chunks/00p09o~6kk284.js"
+  ],
+  "/sign-in": [
+    "static/chunks/0~l7l~vxlhoih.js"
+  ],
+  "/sign-in-mfa": [
+    "static/chunks/128-7gvl6qddq.js"
+  ],
+  "/sign-in-partner": [
+    "static/chunks/0-cyr_k.z3qww.js"
+  ],
+  "/sign-in-sso": [
+    "static/chunks/0.oo6s7gqaa.5.js"
+  ],
+  "/sign-up": [
+    "static/chunks/077v7eaom0lp..js"
+  ],
+  "/support/link": [
+    "static/chunks/17tdwq94on_6i.js"
+  ],
+  "/support/new": [
+    "static/chunks/0db~jelbdh6pt.js"
+  ],
+  "__rewrites": {
+    "afterFiles": [
+      {
+        "source": "/.well-known/vercel/flags"
+      }
+    ],
+    "beforeFiles": [
+      {
+        "source": "/studio/36152cb7fea4/_next/:path+",
+        "destination": "/dashboard/_next/:path+"
+      }
+    ],
+    "fallback": []
+  },
+  "sortedPages": [
+    "/404",
+    "/500",
+    "/_app",
+    "/_error",
+    "/account/audit",
+    "/account/me",
+    "/account/security",
+    "/account/tokens",
+    "/account/tokens/scoped",
+    "/api/ai/code/complete",
+    "/api/ai/docs",
+    "/api/ai/feedback/classify",
+    "/api/ai/feedback/rate",
+    "/api/ai/onboarding/design",
+    "/api/ai/sql/check-api-key",
+    "/api/ai/sql/cron-v2",
+    "/api/ai/sql/filter-v1",
+    "/api/ai/sql/generate-v4",
+    "/api/ai/sql/parse-client-code",
+    "/api/ai/sql/policy",
+    "/api/ai/sql/title-v2",
+    "/api/check-cname",
+    "/api/cli-release-version",
+    "/api/connect",
+    "/api/content/graphql",
+    "/api/edge-functions/test",
+    "/api/enabled-features-overrides",
+    "/api/generate-attachment-url",
+    "/api/get-deployment-commit",
+    "/api/get-ip-address",
+    "/api/get-utc-time",
+    "/api/integrations/stripe-sync",
+    "/api/mcp",
+    "/api/parse-query",
+    "/api/platform/auth/[ref]/invite",
+    "/api/platform/auth/[ref]/magiclink",
+    "/api/platform/auth/[ref]/otp",
+    "/api/platform/auth/[ref]/recover",
+    "/api/platform/auth/[ref]/users",
+    "/api/platform/auth/[ref]/users/[id]",
+    "/api/platform/auth/[ref]/users/[id]/factors",
+    "/api/platform/database/[ref]/pooling",
+    "/api/platform/integrations/github/authorization",
+    "/api/platform/integrations/github/connections",
+    "/api/platform/integrations/github/repositories",
+    "/api/platform/integrations/[slug]",
+    "/api/platform/organizations",
+    "/api/platform/organizations/[slug]/billing/subscription",
+    "/api/platform/pg-meta/[ref]/column-privileges",
+    "/api/platform/pg-meta/[ref]/extensions",
+    "/api/platform/pg-meta/[ref]/foreign-tables",
+    "/api/platform/pg-meta/[ref]/materialized-views",
+    "/api/platform/pg-meta/[ref]/policies",
+    "/api/platform/pg-meta/[ref]/publications",
+    "/api/platform/pg-meta/[ref]/query",
+    "/api/platform/pg-meta/[ref]/tables",
+    "/api/platform/pg-meta/[ref]/triggers",
+    "/api/platform/pg-meta/[ref]/types",
+    "/api/platform/pg-meta/[ref]/views",
+    "/api/platform/profile",
+    "/api/platform/projects",
+    "/api/platform/projects/[ref]",
+    "/api/platform/projects/[ref]/analytics/endpoints/[name]",
+    "/api/platform/projects/[ref]/analytics/log-drains",
+    "/api/platform/projects/[ref]/analytics/log-drains/[uuid]",
+    "/api/platform/projects/[ref]/api/graphql",
+    "/api/platform/projects/[ref]/api/rest",
+    "/api/platform/projects/[ref]/api-keys/temporary",
+    "/api/platform/projects/[ref]/billing/addons",
+    "/api/platform/projects/[ref]/config",
+    "/api/platform/projects/[ref]/config/postgrest",
+    "/api/platform/projects/[ref]/content",
+    "/api/platform/projects/[ref]/content/count",
+    "/api/platform/projects/[ref]/content/folders",
+    "/api/platform/projects/[ref]/content/folders/[id]",
+    "/api/platform/projects/[ref]/content/item/[id]",
+    "/api/platform/projects/[ref]/databases",
+    "/api/platform/projects/[ref]/infra-monitoring",
+    "/api/platform/projects/[ref]/run-lints",
+    "/api/platform/projects/[ref]/settings",
+    "/api/platform/props/org/[slug]",
+    "/api/platform/props/project/[ref]",
+    "/api/platform/props/project/[ref]/api",
+    "/api/platform/storage/[ref]/buckets",
+    "/api/platform/storage/[ref]/buckets/[id]",
+    "/api/platform/storage/[ref]/buckets/[id]/empty",
+    "/api/platform/storage/[ref]/buckets/[id]/objects",
+    "/api/platform/storage/[ref]/buckets/[id]/objects/download",
+    "/api/platform/storage/[ref]/buckets/[id]/objects/list",
+    "/api/platform/storage/[ref]/buckets/[id]/objects/move",
+    "/api/platform/storage/[ref]/buckets/[id]/objects/public-url",
+    "/api/platform/storage/[ref]/buckets/[id]/objects/sign",
+    "/api/platform/storage/[ref]/buckets/[id]/objects/sign-multi",
+    "/api/platform/telemetry/event",
+    "/api/status-override",
+    "/api/v1/projects/[ref]/api-keys",
+    "/api/v1/projects/[ref]/database/migrations",
+    "/api/v1/projects/[ref]/functions",
+    "/api/v1/projects/[ref]/functions/[slug]",
+    "/api/v1/projects/[ref]/functions/[slug]/body",
+    "/api/v1/projects/[ref]/types/typescript",
+    "/authorize",
+    "/aws-marketplace-onboarding",
+    "/claim-project",
+    "/cli/login",
+    "/forgot-password",
+    "/forgot-password-mfa",
+    "/integrations/github/authorize",
+    "/integrations/vercel/install",
+    "/integrations/vercel/[slug]/deploy-button/new-project",
+    "/integrations/vercel/[slug]/marketplace/choose-project",
+    "/join",
+    "/logout",
+    "/maintenance",
+    "/new",
+    "/new/[slug]",
+    "/org",
+    "/org/_/[[...routeSlug]]",
+    "/org/[slug]",
+    "/org/[slug]/apps",
+    "/org/[slug]/audit",
+    "/org/[slug]/billing",
+    "/org/[slug]/documents",
+    "/org/[slug]/general",
+    "/org/[slug]/integrations",
+    "/org/[slug]/private-apps",
+    "/org/[slug]/security",
+    "/org/[slug]/sso",
+    "/org/[slug]/team",
+    "/org/[slug]/usage",
+    "/org/[slug]/webhooks",
+    "/org/[slug]/webhooks/[endpointId]",
+    "/organizations",
+    "/partners/stripe/projects/login",
+    "/project/_/[[...routeSlug]]",
+    "/project/[ref]",
+    "/project/[ref]/advisors/performance",
+    "/project/[ref]/advisors/rules/performance",
+    "/project/[ref]/advisors/rules/security",
+    "/project/[ref]/advisors/security",
+    "/project/[ref]/api",
+    "/project/[ref]/auth/audit-logs",
+    "/project/[ref]/auth/hooks",
+    "/project/[ref]/auth/mfa",
+    "/project/[ref]/auth/oauth-apps",
+    "/project/[ref]/auth/oauth-server",
+    "/project/[ref]/auth/overview",
+    "/project/[ref]/auth/passkeys",
+    "/project/[ref]/auth/performance",
+    "/project/[ref]/auth/policies",
+    "/project/[ref]/auth/protection",
+    "/project/[ref]/auth/providers",
+    "/project/[ref]/auth/rate-limits",
+    "/project/[ref]/auth/sessions",
+    "/project/[ref]/auth/smtp",
+    "/project/[ref]/auth/templates",
+    "/project/[ref]/auth/templates/[templateId]",
+    "/project/[ref]/auth/third-party",
+    "/project/[ref]/auth/url-configuration",
+    "/project/[ref]/auth/users",
+    "/project/[ref]/branches",
+    "/project/[ref]/branches/merge-requests",
+    "/project/[ref]/database/backups/pitr",
+    "/project/[ref]/database/backups/restore-to-new-project",
+    "/project/[ref]/database/backups/scheduled",
+    "/project/[ref]/database/column-privileges",
+    "/project/[ref]/database/extensions",
+    "/project/[ref]/database/functions",
+    "/project/[ref]/database/indexes",
+    "/project/[ref]/database/migrations",
+    "/project/[ref]/database/publications",
+    "/project/[ref]/database/publications/[id]",
+    "/project/[ref]/database/replication",
+    "/project/[ref]/database/replication/replica/[replicaId]",
+    "/project/[ref]/database/replication/[pipelineId]",
+    "/project/[ref]/database/roles",
+    "/project/[ref]/database/schemas",
+    "/project/[ref]/database/settings",
+    "/project/[ref]/database/tables",
+    "/project/[ref]/database/tables/[id]",
+    "/project/[ref]/database/triggers",
+    "/project/[ref]/database/triggers/data",
+    "/project/[ref]/database/triggers/event",
+    "/project/[ref]/database/types",
+    "/project/[ref]/editor",
+    "/project/[ref]/editor/new",
+    "/project/[ref]/editor/[id]",
+    "/project/[ref]/functions",
+    "/project/[ref]/functions/new",
+    "/project/[ref]/functions/secrets",
+    "/project/[ref]/functions/[functionSlug]",
+    "/project/[ref]/functions/[functionSlug]/code",
+    "/project/[ref]/functions/[functionSlug]/details",
+    "/project/[ref]/functions/[functionSlug]/invocations",
+    "/project/[ref]/functions/[functionSlug]/logs",
+    "/project/[ref]/integrations",
+    "/project/[ref]/integrations/[id]",
+    "/project/[ref]/integrations/[id]/[pageId]",
+    "/project/[ref]/integrations/[id]/[pageId]/[childId]",
+    "/project/[ref]/logs",
+    "/project/[ref]/logs/auth-logs",
+    "/project/[ref]/logs/cron-logs",
+    "/project/[ref]/logs/dedicated-pooler-logs",
+    "/project/[ref]/logs/edge-functions-logs",
+    "/project/[ref]/logs/edge-logs",
+    "/project/[ref]/logs/explorer",
+    "/project/[ref]/logs/explorer/recent",
+    "/project/[ref]/logs/explorer/saved",
+    "/project/[ref]/logs/explorer/templates",
+    "/project/[ref]/logs/pg-upgrade-logs",
+    "/project/[ref]/logs/pgcron-logs",
+    "/project/[ref]/logs/pooler-logs",
+    "/project/[ref]/logs/postgres-logs",
+    "/project/[ref]/logs/postgrest-logs",
+    "/project/[ref]/logs/realtime-logs",
+    "/project/[ref]/logs/replication-logs",
+    "/project/[ref]/logs/storage-logs",
+    "/project/[ref]/merge",
+    "/project/[ref]/observability",
+    "/project/[ref]/observability/api-overview",
+    "/project/[ref]/observability/auth",
+    "/project/[ref]/observability/database",
+    "/project/[ref]/observability/edge-functions",
+    "/project/[ref]/observability/postgrest",
+    "/project/[ref]/observability/query-insights",
+    "/project/[ref]/observability/query-performance",
+    "/project/[ref]/observability/realtime",
+    "/project/[ref]/observability/storage",
+    "/project/[ref]/observability/[id]",
+    "/project/[ref]/realtime/inspector",
+    "/project/[ref]/realtime/policies",
+    "/project/[ref]/realtime/settings",
+    "/project/[ref]/settings/addons",
+    "/project/[ref]/settings/api",
+    "/project/[ref]/settings/api-keys",
+    "/project/[ref]/settings/api-keys/legacy",
+    "/project/[ref]/settings/billing/usage",
+    "/project/[ref]/settings/compute-and-disk",
+    "/project/[ref]/settings/dashboard",
+    "/project/[ref]/settings/general",
+    "/project/[ref]/settings/infrastructure",
+    "/project/[ref]/settings/integrations",
+    "/project/[ref]/settings/jwt",
+    "/project/[ref]/settings/jwt/legacy",
+    "/project/[ref]/settings/log-drains",
+    "/project/[ref]/settings/webhooks",
+    "/project/[ref]/settings/webhooks/[endpointId]",
+    "/project/[ref]/sql",
+    "/project/[ref]/sql/quickstarts",
+    "/project/[ref]/sql/templates",
+    "/project/[ref]/sql/[id]",
+    "/project/[ref]/storage/analytics",
+    "/project/[ref]/storage/analytics/buckets/[bucketId]",
+    "/project/[ref]/storage/files",
+    "/project/[ref]/storage/files/buckets/[bucketId]",
+    "/project/[ref]/storage/files/policies",
+    "/project/[ref]/storage/files/settings",
+    "/project/[ref]/storage/s3",
+    "/project/[ref]/storage/vectors",
+    "/project/[ref]/storage/vectors/buckets/[bucketId]",
+    "/redeem",
+    "/reset-password",
+    "/sign-in",
+    "/sign-in-mfa",
+    "/sign-in-partner",
+    "/sign-in-sso",
+    "/sign-up",
+    "/support/link",
+    "/support/new"
+  ]
+};self.__BUILD_MANIFEST_CB && self.__BUILD_MANIFEST_CB()
