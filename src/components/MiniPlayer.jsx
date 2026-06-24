@@ -9,7 +9,7 @@ export default function MiniPlayer() {
     prevSong,
     currentTime,
     duration,
-    audioRef,
+    seekToPercent,
   } = usePlayer();
 
   // 🚫 HIDE IF NO SONG
@@ -26,12 +26,7 @@ export default function MiniPlayer() {
   // 🎧 SEEK SYSTEM (SAFE + SYNCED)
   const handleSeek = (e) => {
     const percent = Number(e.target.value);
-
-    const audio = audioRef?.current;
-    if (!audio || !duration) return;
-
-    const time = (percent / 100) * duration;
-    audio.currentTime = time;
+    seekToPercent(percent);
   };
 
   // ⏱ FORMAT TIME

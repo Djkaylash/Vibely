@@ -4,6 +4,7 @@ import {
   useState,
   useEffect,
   useRef,
+  useCallback,
 } from "react";
 
 const PlayerContext = createContext();
@@ -25,7 +26,7 @@ export function PlayerProvider({ children }) {
   const currentSong = playlist[currentIndex] || null;
 
   // 🎧 LOAD + PLAY SONG (MAIN ENTRY)
-  const playSong = (song, list = []) => {
+  const playSong = useCallback((song, list = []) => {
     if (!song?.file_url) return;
 
     const audio = audioRef.current;
@@ -41,18 +42,16 @@ export function PlayerProvider({ children }) {
     // 🔥 GLOBAL SYNC FIX
     setActiveSongId(song.id);
 
-    setCurrentSong(song);
-
     audio.src = song.file_url;
     audio.load();
 
     audio.play().catch(() => {});
 
     setIsPlaying(true);
-  };
+  }, []);
 
   // ▶️ GLOBAL PLAY/PAUSE (FIXED SYNC)
-  const togglePlay = () => {
+  const togglePlay = useCallback(() => {
     const audio = audioRef.current;
 
     if (!currentSong?.file_url) return;
@@ -64,10 +63,10 @@ export function PlayerProvider({ children }) {
       audio.play().catch(() => {});
       setIsPlaying(true);
     }
-  };
+  }, [currentSong, isPlaying]);
 
   // ⏭ NEXT SONG
-  const nextSong = () => {
+  const nextSong = useCallback(() => {
     if (!playlist.length) return;
 
     const next =
@@ -76,10 +75,10 @@ export function PlayerProvider({ children }) {
     const song = playlist[next];
 
     playSong(song, playlist);
-  };
+  }, [currentIndex, playlist, playSong]);
 
   // ⏮ PREVIOUS SONG
-  const prevSong = () => {
+  const prevSong = useCallback(() => {
     if (!playlist.length) return;
 
     const prev =
@@ -88,7 +87,15 @@ export function PlayerProvider({ children }) {
     const song = playlist[prev];
 
     playSong(song, playlist);
-  };
+  }, [currentIndex, playlist, playSong]);
+
+  const seekToPercent = useCallback((percent) => {
+    const audio = audioRef.current;
+
+    if (!audio || !duration) return;
+
+    audio.currentTime = (percent / 100) * duration;
+  }, [duration]);
 
   // 🔁 AUDIO SYNC ENGINE
   useEffect(() => {
@@ -118,7 +125,7 @@ export function PlayerProvider({ children }) {
       audio.removeEventListener("loadedmetadata", update);
       audio.removeEventListener("ended", onEnd);
     };
-  }, [currentSong, isPlaying]);
+  }, [currentSong, isPlaying, nextSong]);
 
   return (
     <PlayerContext.Provider
@@ -133,6 +140,7 @@ export function PlayerProvider({ children }) {
         togglePlay,
         nextSong,
         prevSong,
+        seekToPercent,
 
         // ⏱ TIME
         currentTime,
@@ -153,4 +161,5 @@ export function PlayerProvider({ children }) {
   );
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const usePlayer = () => useContext(PlayerContext);

@@ -12,15 +12,8 @@ export default function AdminDashboard() {
   const navigate = useNavigate();
 
   // 🔐 ADMIN ACCESS CHECK
-  useEffect(() => {
-    checkAccess();
-    // eslint-disable-next-line
-  }, []);
-
-  const checkAccess = async () => {
+  async function checkAccess() {
     try {
-      setLoading(true);
-
       // 🔥 GET AUTH USER
       const {
         data: { user },
@@ -81,10 +74,16 @@ export default function AdminDashboard() {
     } finally {
       setLoading(false);
     }
-  };
+  }
 
   // 👥 FETCH USERS
-  const fetchUsers = async () => {
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    checkAccess();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  async function fetchUsers() {
     try {
       const { data, error } = await supabase
         .from("profiles")
@@ -101,7 +100,7 @@ export default function AdminDashboard() {
     } catch (err) {
       console.log("FETCH ERROR:", err);
     }
-  };
+  }
 
   // 🔄 UPDATE ROLE
   const updateRole = async (id, role) => {

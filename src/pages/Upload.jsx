@@ -3,7 +3,6 @@ import { supabase } from "../lib/supabase";
 
 export default function Upload() {
   const [mediaFile, setMediaFile] = useState(null);
-  const [mediaURL, setMediaURL] = useState("");
   const [uploading, setUploading] = useState(false);
 
   const handleFileChange = (e) => {
@@ -13,8 +12,6 @@ export default function Upload() {
 
     setMediaFile(file);
 
-    const fileURL = URL.createObjectURL(file);
-    setMediaURL(fileURL);
   };
 
   // 🚀 UPLOAD FUNCTION (NEW)
@@ -76,7 +73,6 @@ export default function Upload() {
       alert("Upload successful 🎧");
 
       setMediaFile(null);
-      setMediaURL("");
     } catch (err) {
       console.log(err);
       alert("Something went wrong");

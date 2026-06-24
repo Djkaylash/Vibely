@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
 import { usePlayer } from "../context/PlayerContext";
 
@@ -15,13 +15,7 @@ export default function Home() {
   } = usePlayer();
 
   // 🔥 LOAD TRENDING SONGS
-  useEffect(() => {
-    fetchTrendingSongs();
-  }, []);
-
-  const fetchTrendingSongs = async () => {
-    setLoading(true);
-
+  const fetchTrendingSongs = useCallback(async () => {
     const { data, error } = await supabase
       .from("songs")
       .select("*")
@@ -37,7 +31,12 @@ export default function Home() {
 
     setSongs(data || []);
     setLoading(false);
-  };
+  }, []);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    fetchTrendingSongs();
+  }, [fetchTrendingSongs]);
 
   // 🎧 GLOBAL PLAY ENGINE
   const handlePlay = (song) => {

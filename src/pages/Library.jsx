@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
 import { usePlayer } from "../context/PlayerContext";
 
@@ -10,19 +10,12 @@ export default function Library() {
   const {
     playSong,
     togglePlay,
-    currentSong,
     activeSongId,
     isPlaying,
   } = usePlayer();
 
   // 🎧 FETCH SONGS
-  useEffect(() => {
-    fetchSongs();
-  }, []);
-
-  const fetchSongs = async () => {
-    setLoading(true);
-
+  const fetchSongs = useCallback(async () => {
     const { data, error } = await supabase
       .from("songs")
       .select("*")
@@ -37,7 +30,12 @@ export default function Library() {
 
     setSongs(data || []);
     setLoading(false);
-  };
+  }, []);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    fetchSongs();
+  }, [fetchSongs]);
 
   // 🎧 GLOBAL PLAY LOGIC
   const handlePlay = (song) => {
